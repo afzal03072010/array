@@ -1,3 +1,5 @@
+Basic questions
+
 1.	Check whether a number is Odd or Even.
 Input:
 import java.util.Scanner;
@@ -21,8 +23,8 @@ public class OddEven {
 Output:
 Enter a number: 3
 3 is Odd
-------------------------------------------------------------------------------------------------------------- 
-2. Check whether a number is Positive, Negative, or Zero.
+ --------------------------------------------------------------------------------------------------------
+2.Check whether a number is Positive, Negative, or Zero.
 Input: 
 import java.util.Scanner;
 
@@ -48,8 +50,7 @@ public class PositiveNegativeZero {
 Output: 
 Enter a number: -30
 -30 is Negative
--------------------------------------------------------------------------------------------------------------
-
+ --------------------------------------------------------------------------------------------------------
 3.Find the largest of two numbers.
 Input:
 import java.util.Scanner;
@@ -78,6 +79,456 @@ Out put:
 Enter first number: 1
 Enter second number: 2
 2 is the largest number
+--------------------------------------------------------------------------------------------------------
+4. Find the smallest of two numbers.
+Input:
+import java.util.Scanner;
 
--------------------------------------------------------------------------------------------------------------
+public class SmallestOfTwo {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
 
+        System.out.print("Enter first number: ");
+        int num1 = sc.nextInt();
+
+        System.out.print("Enter second number: ");
+        int num2 = sc.nextInt();
+
+        if (num1 < num2) {
+            System.out.println(num1 + " is the smallest number");
+        } else if (num2 < num1) {
+            System.out.println(num2 + " is the smallest number");
+        } else {
+            System.out.println("Both numbers are equal");
+        }
+        sc.close();
+    }
+}
+Output:
+Enter first number: 6
+Enter second number: 5
+5 is the smallest number
+ --------------------------------------------------------------------------------------------------------
+5. Check whether a person is eligible to vote.
+Input:
+import java.util.Scanner;
+
+public class eligibletovote {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter age: ");
+        int num1 = sc.nextInt();
+
+        if (num1 >= 18) {
+            System.out.println("eligible to vote");
+        } else if (num1 < 18) {
+            System.out.println("not eligible to vote");
+        
+        }
+
+        sc.close();
+    }
+}
+Output:
+Enter age: 17
+not eligible to vote
+ --------------------------------------------------------------------------------------------------------
+6. Check whether a number is divisible by 5.
+Input :
+import java.util.Scanner;
+
+public class divisibleby5 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number: ");
+        int num1 = sc.nextInt();
+
+        if (num1 % 5 == 0 ) {
+            System.out.println("Yes the number is divisible by 5");
+        } else  {
+            System.out.println("No the number is divisible by 5");
+        
+        }
+
+        sc.close();
+    }
+}
+Output :
+Enter number: 747
+No the number is divisible by 5
+ --------------------------------------------------------------------------------------------------------
+7. Check whether a number is divisible by both 3 and 5.
+Input :
+import java.util.Scanner;
+
+public class divisibleby5and3 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number: ");
+        int num1 = sc.nextInt();
+
+        if (num1 % 5 == 0 & num1 % 3 == 0 ) {
+            System.out.println("Yes the number is divisible by both 3 & 5");
+        } else  {
+            System.out.println("No the number is divisible by both 3 & 5");
+        
+        }
+
+        sc.close();
+    }
+}
+Output :
+Enter number: 45
+Yes the number is divisible by both 3 & 5
+
+ --------------------------------------------------------------------------------------------------------
+8. Find the largest of three numbers.
+Input :
+import java.util.Scanner;
+public class LargestOfThree {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter first number: ");
+        int num1 = sc.nextInt();
+        System.out.print("Enter second number: ");
+        int num2 = sc.nextInt();
+
+        System.out.print("Enter third number: ");
+        int num3 = sc.nextInt();
+        if (num1 >= num2 && num1 >= num3) {
+            System.out.println(num1 + " is the largest number");
+        } else if (num2 >= num1 && num2 >= num3) {
+            System.out.println(num2 + " is the largest number");
+        } else {
+            System.out.println(num3 + " is the largest number");
+        }
+        sc.close();
+    }
+}
+Output:
+Enter first number: 99
+Enter second number: 88
+Enter third number: 100
+100 is the largest number
+ --------------------------------------------------------------------------------------------------------
+9. Check whether a year is a Leap Year.
+Input:
+import java.util.Scanner;
+
+public class LeapYear {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a year: ");
+        int year = sc.nextInt();
+
+        if ((year % 400 == 0) || (year % 4 == 0 && year % 100 != 0)) {
+            System.out.println(year + " is a Leap Year");
+        } else {
+            System.out.println(year + " is not a Leap Year");
+        }
+
+        sc.close();
+    }
+}
+Output:
+Enter a year: 2025
+2025 is not a Leap Year
+ --------------------------------------------------------------------------------------------------------
+10. Check whether a character is a Vowel or Consonant.
+Input:
+import java.util.Scanner;
+
+public class VowelOrConsonant {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a character: ");
+        char ch = sc.next().charAt(0);
+
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+            ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') {
+            System.out.println(ch + " is a Vowel");
+        } else {
+            System.out.println(ch + " is a Consonant");
+        }
+
+        sc.close();
+    }
+}
+Output:
+Enter a character: A
+A is a Vowel
+ --------------------------------------------------------------------------------------------------------
+11. Check whether a character is an Alphabet or Not.
+Input:
+import java.util.Scanner;
+
+public class AlphabetOrNot {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a character: ");
+        char ch = sc.next().charAt(0);
+
+        if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) {
+            System.out.println(ch + " is an Alphabet");
+        } else {
+            System.out.println(ch + " is not an Alphabet");
+        }
+
+        sc.close();
+    }
+}
+Output:
+Enter a character: J
+J is an Alphabet
+ --------------------------------------------------------------------------------------------------------
+12. Check whether a character is Uppercase or Lowercase.
+Input:
+import java.util.Scanner;
+
+public class UppercaseOrLowercase {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a character: ");
+        char ch = sc.next().charAt(0);
+
+        if (ch >= 'A' && ch <= 'Z') {
+            System.out.println(ch + " is an Uppercase letter");
+        } else if (ch >= 'a' && ch <= 'z') {
+            System.out.println(ch + " is a Lowercase letter");
+        } else {
+            System.out.println(ch + " is not an Alphabet");
+        }
+
+        sc.close();
+    }
+}
+Output:
+Enter a character: a
+a is a Lowercase letter
+ --------------------------------------------------------------------------------------------------------
+13. Find whether a number is a multiple of 10.
+Input:
+import java.util.Scanner;
+
+public class MultipleOfTen {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        if (num % 10 == 0) {
+            System.out.println(num + " is a multiple of 10");
+        } else {
+            System.out.println(num + " is not a multiple of 10");
+        }
+
+        sc.close();
+    }
+}
+Output:
+Enter a number: 2
+2 is not a multiple of 10
+ --------------------------------------------------------------------------------------------------------
+14. Find the absolute value of a number.
+Input:
+import java.util.Scanner;
+
+public class AbsoluteValue {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        if (num < 0) {
+            num = -num;
+        }
+
+        System.out.println("Absolute value = " + num);
+
+        sc.close();
+    }
+}
+Output:
+Enter a number: 3
+Absolute value = 3
+ --------------------------------------------------------------------------------------------------------
+15. Check whether a number is a three-digit number.
+Input:
+import java.util.Scanner;
+
+public class ThreeDigitNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        if (num >= 100 && num <= 999 || num <= -100 && num >= -999) {
+            System.out.println(num + " is a three-digit number");
+        } else {
+            System.out.println(num + " is not a three-digit number");
+        }
+
+        sc.close();
+    }
+}
+Output:
+Enter a number: 2000
+2000 is not a three-digit number
+ --------------------------------------------------------------------------------------------------------
+16. Find whether a number is greater than 100.
+Input:
+import java.util.Scanner;
+
+public class greaterthan100 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        if (num > 100 ) {
+            System.out.println(num + " is grater than 100");
+        } else {
+            System.out.println(num + " is smaller than 100");
+        }
+
+        sc.close();
+    }
+}
+
+Output:
+Enter a number: 90000
+90000 is grater than 100
+ --------------------------------------------------------------------------------------------------------
+17. Check whether a number is Prime or Not.
+Input:
+import java.util.Scanner;
+
+public class PrimeNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        boolean isPrime = true;
+
+        if (num <= 1) {
+            isPrime = false;
+        } else {
+            for (int i = 2; i <= num / 2; i++) {
+                if (num % i == 0) {
+                    isPrime = false;
+                    break;
+                }
+            }
+        }
+
+        if (isPrime) {
+            System.out.println(num + " is a Prime Number");
+        } else {
+            System.out.println(num + " is not a Prime Number");
+        }
+
+        sc.close();
+    }
+}
+
+Output:
+Enter a number: 3
+3 is a Prime Number
+ --------------------------------------------------------------------------------------------------------
+18. Check whether a number is a Palindrome.
+Input:
+import java.util.Scanner;
+public class PalindromeNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+        int original = num;
+        int reverse = 0;
+
+        while (num != 0) {
+            int digit = num % 10;
+            reverse = reverse * 10 + digit;
+            num = num / 10;
+        }
+
+        if (original == reverse) {
+            System.out.println(original + " is a Palindrome Number");
+        } else {
+            System.out.println(original + " is not a Palindrome Number");
+        }
+        sc.close();
+    }
+}
+Output: Enter a number: 232
+232 is a Palindrome Number
+-------------------------------------------------------------------------------------------------------- 
+19. Check whether a number is an Armstrong Number.
+Input:
+import java.util.Scanner;
+public class ArmstrongNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+        int original = num;
+        int sum = 0;
+        while (num != 0) {
+            int digit = num % 10;
+            sum += digit * digit * digit;
+            num = num / 10;
+        }
+        if (sum == original) {
+            System.out.println(original + " is an Armstrong Number");
+        } else {
+            System.out.println(original + " is not an Armstrong Number");
+        }
+        sc.close();
+    }
+}
+Output:
+Enter a number: 153
+153 is an Armstrong Number
+ --------------------------------------------------------------------------------------------------------
+20. Check whether a number is a Perfect Number. 
+Input:
+import java.util.Scanner;
+public class PerfectNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        int sum = 0;
+
+        for (int i = 1; i < num; i++) {
+            if (num % i == 0) {
+                sum += i;
+            }
+        }
+        if (sum == num) {
+            System.out.println(num + " is a Perfect Number");
+        } else {
+            System.out.println(num + " is not a Perfect Number");
+        }
+        sc.close();
+    }
+}
+Output:
+Enter a number: 0
+0 is a Perfect Number
